@@ -1,0 +1,133 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+.app-wrapper{
+  padding: 0 80px;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+body{
+  background-color: #f8fafc;
+  min-height: 100hv;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+
+}
+.logo {
+  font-size: 24px;
+}
+.nav-links{
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+.nav-links a{
+  text-decoration: none;
+  color: #475569;
+  font-weight: 500;
+}
+.nav-links a hover{
+  color: #0284c7
+}
+.nav-auth button{
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  margin-left: 10px;
+} 
+.btn-signup{
+  background-color: #0d0c22;
+  color: white;
+}
+.btn-login{
+  background-color: transparent;
+  color: #475569;
+}
+
+.hero-container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 80px;
+  gap: 60px;
+}
+
+.hero-left{
+  flex: 1;
+}
+.badge{
+  background: #bfbfc4;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+.hero-left h1{
+  font-size: 44x;
+  line-height: 1.2;
+  margin: 24px 0;
+  color: #0f172a;
+}
+
+.hero-left h1 span{
+  color: #0284c7;
+}
+
+.features-list{
+  list-style: none;
+  margin-bottom: 45px;
+}
+.features-list li{
+  margin: 14px 0;
+  color: #475569;
+  font-size: 16px;
+}
+
+.btn-cta {
+  background-color: #0d0c22;
+  color: white;
+  padding: 16px 32px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.2);  
+}
+.hero-right{
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.mockup-card{
+  background: linear-gradient(135deg, #e8f0fe 0%, #fbe9e7 100%);
+  width: 340px;
+  height: 460px;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.04);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255,255,255,0.7);
+  justify-content: space-between;
+}
+
+.mockup-input{
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  text-align: left;
+
+}
